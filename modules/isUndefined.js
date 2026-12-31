@@ -5,5 +5,5 @@
  * @ensures result === (typeof obj === "undefined")
  */
 export default function isUndefined(obj) {
-  return obj === undefined;
+  return obj === void 0;
 }
