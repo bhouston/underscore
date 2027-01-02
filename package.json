@@ -80,7 +80,7 @@
     "qunit": "^2.26.0",
     "rollup": "^2.80.0",
     "terser": "^5.51.4",
-    "verifyscript": "0.0.24"
+    "verifyscript": "0.0.26"
   },
   "scripts": {
     "vsc": "vsc",
